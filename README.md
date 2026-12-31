@@ -1,6 +1,6 @@
 # CPU scheduling simulator
 
-*Team coursework · C++11*
+*C++11 · Scheduling algorithms · Team project*
 
 The simulator compares eight scheduling policies on process workloads. It produces a timeline of running and waiting processes or a table of completion and turnaround statistics.
 
